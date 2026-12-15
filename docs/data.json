@@ -2,12 +2,12 @@
  "meta": {
   "niche": "SEO and generative engine optimization (GEO) for B2B SaaS",
   "audience": "the content and SEO lead at a B2B SaaS company",
-  "updated": "2026-11-30T19:09:35+00:00",
+  "updated": "2026-12-15T01:38:47+00:00",
   "title": "Study Radar",
   "repo": "nico497/study-radar",
   "run": {
    "sources": 19,
-   "new_items": 125,
+   "new_items": 150,
    "studies": 10,
    "deferred": 0,
    "briefed": 0,
@@ -22,18 +22,18 @@
  "health": [
   {
    "name": "Google Search Central",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 10,
    "new": 0,
    "error": null,
    "url": "https://developers.google.com/search/blog/feed.xml",
    "method": "feed",
-   "posts_new": 4
+   "posts_new": 6
   },
   {
    "name": "Google Search Status",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 1,
    "new": 0,
@@ -44,7 +44,7 @@
   },
   {
    "name": "Bing Webmaster",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 10,
    "new": 0,
@@ -55,9 +55,9 @@
   },
   {
    "name": "OpenAI",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
-   "found": 1432,
+   "found": 1466,
    "new": 0,
    "error": null,
    "url": "https://openai.com/news/rss.xml",
@@ -66,18 +66,18 @@
   },
   {
    "name": "Google Keyword (Search)",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 20,
    "new": 0,
    "error": null,
    "url": "https://blog.google/products-and-platforms/products/search/rss/",
    "method": "feed",
-   "posts_new": 8
+   "posts_new": 14
   },
   {
    "name": "Ahrefs",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 10,
    "new": 0,
@@ -88,7 +88,7 @@
   },
   {
    "name": "Semrush",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 20,
    "new": 0,
@@ -99,64 +99,64 @@
   },
   {
    "name": "Growth Memo",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 20,
    "new": 0,
    "error": null,
    "url": "https://www.growth-memo.com/feed",
    "method": "feed",
-   "posts_new": 8
+   "posts_new": 12
   },
   {
    "name": "Seer Interactive",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 20,
    "new": 0,
    "error": null,
    "url": "https://www.seerinteractive.com/insights/rss.xml",
    "method": "feed",
-   "posts_new": 6
+   "posts_new": 11
   },
   {
    "name": "Profound",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
-   "found": 205,
+   "found": 209,
    "new": 0,
    "error": null,
    "url": "https://www.tryprofound.com/rss/blog.xml",
    "method": "feed",
-   "posts_new": 16
+   "posts_new": 15
   },
   {
    "name": "Orbit Media",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 26,
    "new": 0,
    "error": null,
    "url": "https://www.orbitmedia.com/blog/",
    "method": "page",
-   "posts_new": 2
+   "posts_new": 3
   },
   {
    "name": "Peec AI",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
-   "found": 53,
+   "found": 58,
    "new": 0,
    "error": null,
    "url": "https://peec.ai/blog",
    "method": "page",
-   "posts_new": 8
+   "posts_new": 13
   },
   {
    "name": "AirOps",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
-   "found": 17,
+   "found": 15,
    "new": 0,
    "error": null,
    "url": "https://www.airops.com/blog",
@@ -165,7 +165,7 @@
   },
   {
    "name": "BrightEdge",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 41,
    "new": 0,
@@ -176,7 +176,7 @@
   },
   {
    "name": "SearchPilot",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 4,
    "new": 0,
@@ -187,29 +187,29 @@
   },
   {
    "name": "SparkToro",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 10,
    "new": 0,
    "error": null,
    "url": "https://sparktoro.com/blog/feed/",
    "method": "feed",
-   "posts_new": 5
+   "posts_new": 6
   },
   {
    "name": "Amsive",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 9,
    "new": 0,
    "error": null,
    "url": "https://www.amsive.com/feed/",
    "method": "feed",
-   "posts_new": 3
+   "posts_new": 4
   },
   {
    "name": "Cloudflare",
-   "checked": "2026-11-30T19:09:35+00:00",
+   "checked": "2026-12-15T01:38:47+00:00",
    "ok": true,
    "found": 20,
    "new": 0,
@@ -220,17 +220,22 @@
   },
   {
    "name": "Lily Ray",
-   "checked": "2026-11-30T19:09:35+00:00",
-   "ok": false,
-   "found": 0,
+   "checked": "2026-12-15T01:38:47+00:00",
+   "ok": true,
+   "found": 10,
    "new": 0,
-   "error": "blocked by the site (403)",
+   "error": null,
    "url": "https://lilyraynyc.substack.com/feed",
-   "method": null,
-   "posts_new": 0
+   "method": "feed",
+   "posts_new": 1
   }
  ],
  "pulses": [
+  {
+   "date": "2026-12-15T01:38:47+00:00",
+   "summary": "Found 10 new studies but couldn't brief them this run (triage: Anthropic API 401: invalid x-api-key). They'll be retried next run.",
+   "points": []
+  },
   {
    "date": "2026-11-30T19:09:35+00:00",
    "summary": "Found 10 new studies but couldn't brief them this run (triage: Anthropic API 401: invalid x-api-key). They'll be retried next run.",
